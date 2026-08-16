@@ -1,26 +1,43 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --cream: #f7f2e7;
+  --cream-dim: #efe8d8;
+  --ink: #1a1a18;
+  --ink-soft: #302f2b;
+  --sage: #aebb8c;
+  --sage-dim: #dbe3c9;
+  --lavender: #c7bff2;
+  --lavender-dim: #e6e2f9;
+  --peach: #f0d9ba;
+  --peach-dim: #f8ecd9;
+  --plum: #7a5fc0;
+  --coral: #e8836f;
+  --line: rgba(26, 26, 24, 0.08);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-cream: var(--cream);
+  --color-cream-dim: var(--cream-dim);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-sage: var(--sage);
+  --color-sage-dim: var(--sage-dim);
+  --color-lavender: var(--lavender);
+  --color-lavender-dim: var(--lavender-dim);
+  --color-peach: var(--peach);
+  --color-peach-dim: var(--peach-dim);
+  --color-plum: var(--plum);
+  --color-coral: var(--coral);
+  --color-line: var(--line);
+  --font-sans: var(--font-jakarta);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
 }
